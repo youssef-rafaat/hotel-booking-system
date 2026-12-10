@@ -1,77 +1,38 @@
-## 🏨 Hotel System
+# Hotel Booking System — Angular
 
-### 🚀 Overview
-Hotel System is a modern, responsive web application built with Angular to manage hotel operations. It allows users to explore rooms, make reservations, manage profiles, and enjoy a personalized experience with multi-language support and dark mode!
+A hotel booking front end in Angular 17 with a full admin area: rooms, bookings, users, ads and charts, plus a guest-facing booking flow.
 
----
+**Live demo:** https://hotel-booking-system.vercel.app
+**API:** Upskilling Egypt API (`https://upskilling-egypt.com:3000/api/v0`)
 
-### 🎯 Features
-✅ **User Authentication** – Register, log in, and manage profiles securely.  
-✅ **Room Management** – Browse and explore hotel rooms with details.  
-✅ **Booking System** – Book rooms easily and manage your bookings.  
-✅ **Responsive Design** – Fully responsive and mobile-friendly design.  
-✅ **Profile Management** – Update profile information and manage preferences.  
-✅ **Dark / Light Theme** – Toggle between light and dark themes.  
-✅ **Multi-language Support** – Switch easily between English and Arabic.  
+## Features
 
----
+- **Auth** — login, register, forgot password with a verification flow, and profile management.
+- **Guest flow** — browse rooms and room details, check availability by date, book, and see your own bookings.
+- **Admin dashboard** — charts for bookings and revenue, room management (create, edit, delete, upload images), booking management with status changes, user and ads management.
+- **Favourites** and room reviews with star ratings.
+- **i18n** — English and Arabic, direction switching with the language.
+- **Dark mode** and a responsive layout from 390px up.
 
-### 🛠️ Tech Stack
-- **Frontend:** Angular, TypeScript, SCSS  
-- **UI Framework:** Angular Material  
-- **State Management:** Signals & Services  
-- **Icons:** Material Icons  
-- **Internationalization:** ngx-translate  
-- **Authentication:** JWT (assumed)  
-- **Version Control:** Git + GitHub  
+## Stack
 
----
+| | |
+|---|---|
+| Framework | Angular 17 (standalone components, SSR build with prerendering) |
+| UI | Angular Material 17, Bootstrap 5, Chart.js via ng2-charts, Quill editor, ngx-dropzone |
+| i18n | @ngx-translate/core |
+| Payments | Stripe.js (test mode) |
+| Build | Angular CLI 17 |
+| Deploy | Vercel (static, `dist/hotel-system/browser`) |
 
-### 📂 Project Structure
-```
-hotel-system/
-│── src/
-│   ├── app/
-│   │   ├── core/            # Core modules & services
-│   │   ├── features/        # Feature modules (auth, booking, profile)
-│   │   ├── shared/          # Shared components & utilities
-│   │   ├── environments/    # Environment configurations
-│── angular.json             # Angular project configuration
-│── package.json             # Dependencies & scripts
-│── README.md                # Project documentation like this
-```
+## Run locally
 
----
-
-### 📌 Installation & Setup
-#### 1️⃣ Clone the Repository
-```bash
-git clone https://github.com/YOUSSEF-R-KAMEL/hotel-system.git
-cd hotel-system
-```
-
-#### 2️⃣ Install Dependencies
 ```bash
 npm install
+npm start        # http://localhost:4200
+npm run build
 ```
 
-#### 3️⃣ Run the Development Server
-```bash
-ng serve
-```
-Then open `http://localhost:4200/` in your browser.
+## Notes
 
-#### 4️⃣ Build for Production
-```bash
-ng build --configuration production
-```
-
----
-
-
-### 📱 Contact
-For any inquiries, reach out:  
-- **portfolio:** https://youssef-raafat-angular-portfolio.vercel.app/home
-- **Email:** se.youssefrafat@gmail.com
-- **phone:** +20 01278004938
-- **linkedin:** https://www.linkedin.com/in/youssef-raafat-695591203
+The backend is the public Upskilling Egypt teaching API, shared with other students. No API keys or secrets are stored in this repository.
