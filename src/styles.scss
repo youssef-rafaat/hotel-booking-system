@@ -128,3 +128,7 @@ $hover-color: mat.get-color-from-palette($Hotel-system-primary, 200);
 ::ng-deep .mat-datepicker-content.ng-trigger.ng-trigger-transformPanel {
   background-color: #f7f7f7 !important;
 }
+
+body {
+  overflow-x: hidden;
+}
